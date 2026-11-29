@@ -5,18 +5,18 @@
     "icon": "https://status.orgchain.tech/orgchain-logo.png",
     "slug": "website",
     "status": "down",
-    "uptime": "99.17%",
-    "uptimeDay": "62.05%",
-    "uptimeWeek": "94.58%",
-    "uptimeMonth": "98.75%",
-    "uptimeYear": "99.17%",
+    "uptime": "98.59%",
+    "uptimeDay": "35.39%",
+    "uptimeWeek": "90.77%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "98.59%",
     "time": 447,
     "timeDay": 64,
     "timeWeek": 230,
     "timeMonth": 409,
     "timeYear": 447,
     "dailyMinutesDown": {
-      "2026-11-29": 547
+      "2026-11-29": 930
     }
   },
   {
@@ -25,18 +25,18 @@
     "icon": "https://status.orgchain.tech/orgchain-logo.png",
     "slug": "application-health",
     "status": "down",
-    "uptime": "99.17%",
-    "uptimeDay": "62.06%",
-    "uptimeWeek": "94.58%",
-    "uptimeMonth": "98.75%",
-    "uptimeYear": "99.17%",
+    "uptime": "98.59%",
+    "uptimeDay": "35.40%",
+    "uptimeWeek": "90.77%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "98.59%",
     "time": 400,
     "timeDay": 70,
     "timeWeek": 264,
     "timeMonth": 363,
     "timeYear": 400,
     "dailyMinutesDown": {
-      "2026-11-29": 546
+      "2026-11-29": 930
     }
   },
   {
@@ -45,18 +45,18 @@
     "icon": "https://status.orgchain.tech/orgchain-logo.png",
     "slug": "database",
     "status": "down",
-    "uptime": "99.17%",
-    "uptimeDay": "62.08%",
-    "uptimeWeek": "94.58%",
-    "uptimeMonth": "98.75%",
-    "uptimeYear": "99.17%",
+    "uptime": "98.59%",
+    "uptimeDay": "35.42%",
+    "uptimeWeek": "90.77%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "98.59%",
     "time": 346,
     "timeDay": 70,
     "timeWeek": 222,
     "timeMonth": 316,
     "timeYear": 346,
     "dailyMinutesDown": {
-      "2026-11-29": 546
+      "2026-11-29": 930
     }
   },
   {
@@ -65,18 +65,18 @@
     "icon": "https://status.orgchain.tech/orgchain-logo.png",
     "slug": "blockchain",
     "status": "down",
-    "uptime": "99.17%",
-    "uptimeDay": "62.09%",
-    "uptimeWeek": "94.58%",
-    "uptimeMonth": "98.75%",
-    "uptimeYear": "99.17%",
+    "uptime": "98.59%",
+    "uptimeDay": "35.44%",
+    "uptimeWeek": "90.78%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "98.59%",
     "time": 319,
     "timeDay": 66,
     "timeWeek": 278,
     "timeMonth": 315,
     "timeYear": 319,
     "dailyMinutesDown": {
-      "2026-11-29": 546
+      "2026-11-29": 930
     }
   },
   {
@@ -85,18 +85,18 @@
     "icon": "https://status.orgchain.tech/orgchain-logo.png",
     "slug": "private-storage",
     "status": "down",
-    "uptime": "57.46%",
+    "uptime": "57.13%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "36.44%",
-    "uptimeYear": "57.46%",
+    "uptimeMonth": "35.56%",
+    "uptimeYear": "57.13%",
     "time": 327,
     "timeDay": 39,
     "timeWeek": 307,
     "timeMonth": 319,
     "timeYear": 327,
     "dailyMinutesDown": {
-      "2026-11-29": 987,
+      "2026-11-29": 1371,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
@@ -124,11 +124,11 @@
     "icon": "https://status.orgchain.tech/orgchain-logo.png",
     "slug": "document-processing",
     "status": "down",
-    "uptime": "35.52%",
+    "uptime": "35.31%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "36.44%",
-    "uptimeYear": "35.52%",
+    "uptimeMonth": "35.56%",
+    "uptimeYear": "35.31%",
     "time": 342,
     "timeDay": 50,
     "timeWeek": 246,
@@ -146,7 +146,7 @@
       "2026-10-19": 1440,
       "2026-10-18": 1440,
       "2026-10-17": 314,
-      "2026-11-29": 987,
+      "2026-11-29": 1371,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
@@ -174,18 +174,18 @@
     "icon": "https://status.orgchain.tech/orgchain-logo.png",
     "slug": "institutional-sign-in",
     "status": "down",
-    "uptime": "99.17%",
-    "uptimeDay": "62.14%",
-    "uptimeWeek": "94.59%",
-    "uptimeMonth": "98.76%",
-    "uptimeYear": "99.17%",
+    "uptime": "98.59%",
+    "uptimeDay": "35.48%",
+    "uptimeWeek": "90.78%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "98.59%",
     "time": 303,
     "timeDay": 70,
     "timeWeek": 286,
     "timeMonth": 298,
     "timeYear": 303,
     "dailyMinutesDown": {
-      "2026-11-29": 545
+      "2026-11-29": 929
     }
   },
   {
@@ -194,11 +194,11 @@
     "icon": "https://status.orgchain.tech/orgchain-logo.png",
     "slug": "mail-provider",
     "status": "down",
-    "uptime": "98.00%",
-    "uptimeDay": "62.15%",
-    "uptimeWeek": "94.59%",
-    "uptimeMonth": "97.01%",
-    "uptimeYear": "98.00%",
+    "uptime": "97.43%",
+    "uptimeDay": "35.49%",
+    "uptimeWeek": "90.78%",
+    "uptimeMonth": "96.14%",
+    "uptimeYear": "97.43%",
     "time": 328,
     "timeDay": 58,
     "timeWeek": 270,
@@ -208,7 +208,7 @@
       "2026-11-14": 110,
       "2026-11-13": 141,
       "2026-11-17": 512,
-      "2026-11-29": 545
+      "2026-11-29": 929
     }
   }
 ]
