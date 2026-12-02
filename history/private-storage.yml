@@ -1,7 +1,7 @@
 url: https://orgchain.tech/health/services/private-storage
-status: down
-code: 530
-responseTime: 98
-lastUpdated: 2026-12-01T17:23:53.314Z
+status: up
+code: 200
+responseTime: 307
+lastUpdated: 2026-12-02T21:24:14.179Z
 startTime: 2026-10-15T05:28:43.744Z
 generator: Upptime <https://github.com/upptime/upptime>
